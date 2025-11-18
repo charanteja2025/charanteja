@@ -1,0 +1,2 @@
+# charanteja
+Fullstack developer BCA 
